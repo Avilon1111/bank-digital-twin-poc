@@ -6,6 +6,8 @@ __pycache__/
 .venv/
 venv/
 
+
+
 # Jupyter
 .ipynb_checkpoints/
 
@@ -24,6 +26,8 @@ synthetic_output/09_*
 synthetic_output/10_*
 synthetic_output/11_*
 synthetic_output/12_*
+
+synthetic_output/scenario_loans_*.csv
 
 # Model binaries
 *.pkl
