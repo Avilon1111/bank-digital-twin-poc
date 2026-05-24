@@ -1,0 +1,7 @@
+﻿loan_type,lognormal_mu,lognormal_sigma
+leasing,14.5,0.65
+corporate_loan,15.1,0.8
+working_capital,14.2,0.7
+credit_line,14.4,0.75
+project_loan,15.7,0.85
+equipment_finance,15.0,0.7

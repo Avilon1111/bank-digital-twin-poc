@@ -1,0 +1,6 @@
+﻿bank_id,bank_label,ead_total_bn,transport_ead_bn,transport_share_in_ead,transport_shock_pd_multiplier_for_transport,transport_shock_lgd_add_for_transport
+Bank_1_Conservative,Консервативный банк,129.926,13.696,0.105,1.85,0.04
+Bank_2_TransportHeavy,Банк с концентрацией в транспорте,158.798,88.956,0.56,1.85,0.04
+Bank_3_Corporate,Корпоративный банк,159.007,28.605,0.18,1.85,0.04
+Bank_4_RetailRisk,Банк с рискованным портфелем,118.013,20.729,0.176,1.85,0.04
+Bank_5_WeakCapital,Банк со слабым капиталом,120.696,29.47,0.244,1.85,0.04

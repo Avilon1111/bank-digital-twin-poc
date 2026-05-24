@@ -1,0 +1,6 @@
+﻿bank_id,bank_profile,loans_count,ead_total_bn,actual_reserve_bn,K0_total_capital_before_bn,denominator_0_bn,N1_1_before,N1_2_before,N1_0_before,N1_1_base,N1_2_base,N1_0_base,N1_1_moderate_macro,N1_2_moderate_macro,N1_0_moderate_macro,N1_1_transport_shock,N1_2_transport_shock,N1_0_transport_shock,N1_1_severe_macro,N1_2_severe_macro,N1_0_severe_macro
+Bank_1_Conservative,conservative,30750,129.926,6.54,73.1,471.615,11.78,13.64,15.5,11.8,13.66,15.52,11.2,13.04,14.89,11.07,12.91,14.76,10.15,11.96,13.77
+Bank_2_TransportHeavy,transport_heavy,34497,158.798,16.957,49.298,404.078,8.78,10.49,12.2,8.8,10.51,12.22,7.23,8.9,10.56,6.11,7.73,9.35,4.22,5.81,7.4
+Bank_3_Corporate,corporate,30588,159.007,12.118,66.374,577.163,8.05,9.66,11.5,8.06,9.68,11.52,7.23,8.82,10.64,7.14,8.72,10.53,5.72,7.27,9.04
+Bank_4_RetailRisk,retail_risk,28678,118.013,13.877,36.717,349.686,7.14,8.61,10.5,7.16,8.63,10.52,5.82,7.26,9.1,5.88,7.32,9.17,3.27,4.65,6.44
+Bank_5_WeakCapital,weak_capital,25487,120.696,11.39,28.392,305.292,6.04,7.44,9.3,6.06,7.45,9.32,4.67,6.04,7.86,4.45,5.8,7.61,2.22,3.54,5.29

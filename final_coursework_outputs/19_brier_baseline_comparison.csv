@@ -1,0 +1,5 @@
+﻿model,prediction_logic,brier_score,interpretation,delta_vs_default_rate_baseline
+Zero probability baseline,Всегда прогнозирует PD = 0,0.0329866666666666,Наивный baseline,0.0010881201777777
+Default-rate baseline,Всегда прогнозирует PD = default rate (0.0330),0.0318985464888888,Ключевой baseline,0.0
+Raw LightGBM,Некалиброванные вероятности LightGBM,0.1632012345571509,Вероятности до калибровки,0.131302688068262
+Calibrated LightGBM,LightGBM + isotonic calibration,0.0304582884573348,Используется в downstream PoC,-0.001440258031554

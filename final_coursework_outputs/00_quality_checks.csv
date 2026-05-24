@@ -1,0 +1,8 @@
+﻿check,status,details
+PD output columns,OK,"Required: ['client_id', 'pd_raw', 'pd_calibrated', 'target_default', 'risk_bucket', 'risk_segment']"
+No missing calibrated PD,OK,pd_calibrated should have no NA
+PD range,OK,"min=0.0, max=1.0"
+Compact N1 columns,OK,"Required: ['N1_0_before', 'N1_0_base', 'N1_0_moderate_macro', 'N1_0_transport_shock', 'N1_0_severe_macro']"
+All scenarios present,OK,"Actual: ['base', 'moderate_macro', 'severe_macro', 'transport_shock']"
+Source mapping available,OK,Rows=84
+Severe not softer than moderate,OK,N1 severe should be <= moderate

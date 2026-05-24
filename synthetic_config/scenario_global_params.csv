@@ -1,0 +1,5 @@
+﻿scenario_name,global_pd_multiplier,description
+base,1.0,Базовый модельный пересчёт без макро- и отраслевого шока
+moderate_macro,1.25,Умеренный макроэкономический стресс
+transport_shock,1.1,Отраслевой стресс транспорта
+severe_macro,1.45,Сильный системный стресс

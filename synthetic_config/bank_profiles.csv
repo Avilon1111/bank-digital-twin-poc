@@ -1,0 +1,6 @@
+﻿bank_id,bank_profile,assets_total_bn,target_n1_0_before,k1_share_of_k0,k2_share_of_k0,other_assets_share,operational_risk_to_assets,market_risk_to_assets
+Bank_1_Conservative,conservative,900,15.5,0.76,0.88,0.38,0.0035,0.003
+Bank_2_TransportHeavy,transport_heavy,650,12.2,0.72,0.86,0.3,0.0042,0.004
+Bank_3_Corporate,corporate,1200,11.5,0.7,0.84,0.32,0.0038,0.005
+Bank_4_RetailRisk,retail_risk,500,10.5,0.68,0.82,0.4,0.005,0.002
+Bank_5_WeakCapital,weak_capital,450,9.3,0.65,0.8,0.34,0.0045,0.0035

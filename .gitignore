@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw data
+data/*.pq
+data/*.parquet
+data/*.csv
+
+# Large synthetic outputs
+synthetic_output/04_*
+synthetic_output/05_*
+synthetic_output/06_*
+synthetic_output/07_*
+synthetic_output/08_*
+synthetic_output/09_*
+synthetic_output/10_*
+synthetic_output/11_*
+synthetic_output/12_*
+
+# Model binaries
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
